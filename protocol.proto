@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package agar_go;
+
+option go_package = "protocol/";
+
+enum Move {
+	UP = 0;
+	DOWN = 1;
+	LEFT = 2;
+	RIGHT = 3;
+}
+
+message ClientMessage {
+	Move move = 1;
+	bool press = 2;
+}
+
+enum ErrorCode {
+	PROTOCOL_ERROR = 0;
+}
+
+message Error {
+	ErrorCode code = 1;
+	string message = 2;
+}
+
+message Vector2 {
+	float x = 1;
+	float y = 2;
+}
+
+message Player {
+	Vector2 position = 1;
+	float size = 2;
+}
+
+
+message GameState {
+	uint64 main_player_id = 1;
+	float main_player_angle = 2;
+	map<uint64, Player> players = 3;
+
+	repeated Vector2 dots = 4;
+}
+
+message ServerMessage {
+	oneof type {
+		Error error = 1;
+		GameState game_state = 2;
+	}
+}

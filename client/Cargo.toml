@@ -1,0 +1,12 @@
+[package]
+name = "agar-go"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ewebsock = "0.8.0"
+prost = "0.14.1"
+raylib = { version = "5.5.1", features = [] }
+
+[build-dependencies]
+prost-build = "0.14.1"
