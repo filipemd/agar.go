@@ -1,16 +1,16 @@
 # Agar.go
 
-Simples jogo multiplayer que fiz usando Go para o servidor e Rust para o cliente. O cliente é meio fraco e com alguns hacks.
+Simple multiplayer game I made using Go for the server and Rust for the client. The client is a bit weak and has some hacks.
 
-Antes de rodar o servidor com `go run .` na pasta `server`, dê um `make protobuf` ou manualmente digite o comando que está lá. Para isso você vai ter que instalar o protobuf em seu computador junto com o suporte a Go.
+Before running the server with `go run .` in the `server` folder, run `make protobuf` or manually type the command listed there. For this, you will need to have protobuf installed on your computer along with Go support.
 
-Pontos que podem ser melhorados:
+Points that can be improved:
 
- - Fazer o cliente rodar na Web com WebAssembly;
- - Adicionar um limite de jogadores no servidor e, caso ele seja excedido, criar uma nova sala;
- - Adicionar mais testes;
- - Impedir ataques DDoS.
+ - Make the client run on the Web using WebAssembly;
+ - Add a player limit on the server and, if exceeded, create a new room;
+ - Add more tests;
+ - Prevent DDoS attacks.
 
-Deixando claro que não é porque eu coloquei esses pontos que eu vou cumprir, mas é um "talvez".
+Just to be clear, it’s not because I listed these points that I will implement them, but it’s a "maybe."
 
-O projeto está licensiado sobre a Licensa MIT -- sim, eu gosto de licensas restritivas, mas como é um projeto menor e com menos "único", decidi usar uma licensa permissiva.
+The project is licensed under the MIT License — yes, I like restrictive licenses, but since this is a smaller and less "unique" project, I decided to use a permissive license.
